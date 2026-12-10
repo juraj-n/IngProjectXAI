@@ -4,5 +4,6 @@ scikit-learn
 pillow
 pandas
 numpy
+matplotlib
 
 kagglehub
